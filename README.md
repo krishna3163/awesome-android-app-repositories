@@ -9,10 +9,14 @@
 [![GitHub license](https://img.shields.io/github/license/krishna3163/awesome-android-app-repositories?style=for-the-badge&color=green)](https://github.com/krishna3163/awesome-android-app-repositories/blob/main/LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=git)](https://github.com/krishna3163/awesome-android-app-repositories/pulls)
 [![Automated Sync](https://img.shields.io/badge/Sync-Automated-purple?style=for-the-badge&logo=githubactions)](https://github.com/krishna3163/awesome-android-app-repositories/actions)
+<br>
+[![Telegram](https://img.shields.io/badge/Telegram-@kk3163019-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kk3163019)
+[![Instagram](https://img.shields.io/badge/Instagram-@krishna.0858-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krishna.0858/?hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna0858/)
 
 **Explore new open-source projects, tools, websites, developer libraries, and Android utilities — automatically tracked and updated.**
 
-[📊 Overview](#-catalog-overview) • [🔥 Trending Repos](#-trending--fast-rising-repositories) • [📁 Browse Categories](#-browse-by-platform--category) • [🆕 Latest Discoveries](#-latest-discovered-projects-top-25) • [📚 Complete A–Z Index](docs/all-apps.md) • [🤝 Contributing](#-contributing--suggesting-projects) • [🙌 Acknowledgments](#-acknowledgments--telegram-channels) • [⚖️ Disclaimer](#️-disclaimer)
+[📊 Overview](#-catalog-overview) • [🔥 Trending Repos](#-trending--fast-rising-repositories) • [📁 Browse Categories](#-browse-by-platform--category) • [🆕 Latest Discoveries](#-latest-discovered-projects-top-25) • [📚 Complete A–Z Index](docs/all-apps.md) • [🤝 Contributing](#-contributing--suggesting-projects) • [📬 Connect](#-connect-with-maintainer) • [🙌 Acknowledgments](#-acknowledgments--telegram-channels) • [⚖️ Disclaimer](#️-disclaimer)
 
 </div>
 
@@ -659,6 +663,16 @@ Explore our curated network of Android power-user tools, no-root alternatives, w
 * 🛡️ **[Best Root Apps for Android](https://github.com/krishna3163/best-root-apps-for-android)** — 500+ curated root apps, Magisk/KernelSU/APatch modules, and rooting guides.
 * ⚡ **[Shizuku Web Portal](https://github.com/krishna3163/shizuku-web)** ([Live App](https://shizuku-web.onrender.com)) — Modern PostHog-styled web companion, ADB setup wizard, and app directory.
 * 📱 **[Awesome Android App Repositories](https://github.com/krishna3163/awesome-android-app-repositories)** — Constantly updated catalog of open-source Android apps, utilities, and developer tools.
+
+---
+
+## 📬 Connect with Maintainer
+
+Have questions, suggestions, or want to collaborate? Connect directly:
+
+- ✈️ **Telegram**: [@kk3163019](https://t.me/kk3163019)
+- 📸 **Instagram**: [@krishna.0858](https://www.instagram.com/krishna.0858/?hl=en)
+- 💼 **LinkedIn**: [Krishna on LinkedIn](https://www.linkedin.com/in/krishna0858/)
 
 ---
 
