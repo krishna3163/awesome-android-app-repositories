@@ -361,8 +361,9 @@ def main() -> int:
         return 1
 
     if not settings.telegram_api_id or not settings.telegram_api_hash:
-        logger.error("[ERROR] TELEGRAM_API_ID and TELEGRAM_API_HASH are required")
-        return 1
+        logger.warning("::warning title=Missing Telegram Credentials::TELEGRAM_API_ID and TELEGRAM_API_HASH are not set in GitHub secrets.")
+        logger.warning("[WARNING] TELEGRAM_API_ID and TELEGRAM_API_HASH are required. Skipping sync to avoid recurring failure alerts.")
+        return 0
 
     if not settings.telegram_session_string:
         logger.warning("::warning title=Missing Telegram Session::TELEGRAM_SESSION_STRING is not set.")
